@@ -1,0 +1,842 @@
+/* =========================
+   GENERAL
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  background: linear-gradient(135deg, #eef4ff, #d9e7ff);
+}
+
+.pagina {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* =========================
+   HEADER Y FOOTER
+========================= */
+
+.header,
+.footer {
+  background: linear-gradient(90deg, #0d47a1, #1976d2, #42a5f5);
+  color: white;
+  text-align: center;
+}
+
+.header {
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.header h2 {
+  font-size: 34px;
+}
+
+.footer {
+  margin-top: auto;
+  padding: 18px;
+  box-shadow: 0 -5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.footer h3 {
+  font-size: 24px;
+}
+
+/* =========================
+   INICIO
+========================= */
+
+.contenido {
+  flex: 1;
+  width: 90%;
+  max-width: 1600px;
+  margin: auto;
+  padding: 40px 0;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.izquierda {
+  width: 700px;
+}
+
+.izquierda h1 {
+  color: #0d47a1;
+  font-size: 90px;
+  line-height: 1;
+}
+
+.subtitulo {
+  margin: 25px 0 45px;
+  color: #555;
+  font-size: 34px;
+}
+
+.derecha {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* =========================
+   BOTONES
+========================= */
+
+.botones {
+  display: grid;
+  grid-template-columns: repeat(2, 320px);
+  gap: 35px;
+}
+
+.botones button,
+.boton-link,
+.contacto {
+  width: 100%;
+  height: 90px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border: none;
+  border-radius: 18px;
+
+  background: linear-gradient(135deg, #00bcd4, #009688);
+  color: white;
+
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+
+  transition: 0.3s;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.botones button:hover,
+.boton-link:hover,
+.contacto:hover {
+  transform: translateY(-5px);
+  background: linear-gradient(135deg, #26c6da, #00897b);
+}
+
+/* =========================
+   IMAGEN PRINCIPAL
+========================= */
+
+.foto {
+  width: 420px;
+  height: 500px;
+  padding: 10px;
+
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+.foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.contacto {
+  width: 420px;
+  margin-top: 30px;
+}
+
+/* =========================
+   DESCRIPCIÓN
+========================= */
+
+.descripcion {
+  max-width: 700px;
+  margin-top: 20px;
+
+  color: #444;
+  font-size: 24px;
+  line-height: 1.8;
+}
+
+/* =========================
+   LOGROS
+========================= */
+
+.contenido-logros {
+  flex: 1;
+  width: 90%;
+  max-width: 1400px;
+
+  margin: 0 auto;
+  padding: 70px 0 30px;
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.contenido-logros h1 {
+  grid-column: 1 / -1;
+
+  margin: 0 0 10px;
+
+  text-align: center;
+  color: #0d47a1;
+  font-size: 55px;
+}
+
+/* TARJETAS */
+
+.tarjeta-logro {
+  min-height: 350px;
+  padding: 30px;
+
+  display: flex;
+  align-items: center;
+  gap: 35px;
+
+  background: white;
+  border-radius: 20px;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: 0.3s;
+}
+
+.tarjeta-logro:hover {
+  transform: translateY(-8px);
+}
+
+/* IMÁGENES */
+
+.foto-logro {
+  width: 230px;
+  height: 230px;
+
+  flex-shrink: 0;
+  overflow: hidden;
+
+  background: #eef4ff;
+  border-radius: 18px;
+}
+
+.foto-logro img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* INFORMACIÓN */
+
+.info-logro h3 {
+  margin-bottom: 12px;
+  color: #0d47a1;
+  font-size: 26px;
+}
+
+.info-logro p {
+  margin: 7px 0;
+  color: #444;
+  font-size: 19px;
+}
+
+/* =========================
+   EXPERIENCIA
+========================= */
+
+.contenido-experiencia {
+  flex: 1;
+
+  width: 90%;
+  max-width: 900px;
+
+  margin: 0 auto;
+  padding: 70px 0 30px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 35px;
+}
+
+.contenido-experiencia h1 {
+  margin: 0;
+
+  color: #0d47a1;
+  font-size: 55px;
+  text-align: center;
+}
+
+.tarjeta-experiencia {
+  width: 600px;
+  min-height: 440px;
+  padding: 40px;
+
+  background: white;
+  border-radius: 25px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: 0.3s;
+}
+
+.tarjeta-experiencia:hover {
+  transform: translateY(-6px);
+}
+
+.logo-empresa {
+  width: 280px;
+  height: 240px;
+  margin-bottom: 30px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  overflow: hidden;
+
+  background: #f5f5f5;
+  border-radius: 20px;
+}
+
+.logo-empresa img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.info-experiencia h3 {
+  margin-bottom: 15px;
+  color: #0d47a1;
+  font-size: 28px;
+}
+
+.info-experiencia p {
+  margin: 8px 0;
+  color: #444;
+  font-size: 20px;
+}
+
+/* =========================
+   HABILIDADES
+========================= */
+
+.contenido-habilidades {
+  flex: 1;
+
+  padding: 70px 50px 30px;
+  text-align: center;
+}
+
+.contenido-habilidades h1 {
+  margin-bottom: 40px;
+
+  color: #0d47a1;
+  font-size: 50px;
+}
+
+.contenedor-habilidades {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 30px;
+}
+
+.tarjeta-habilidad {
+  width: 350px;
+  min-height: 400px;
+  padding: 30px;
+
+  background: white;
+  border-radius: 25px;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: 0.3s;
+}
+
+.tarjeta-habilidad:hover {
+  transform: translateY(-8px);
+}
+
+.tarjeta-habilidad h2 {
+  margin-bottom: 25px;
+  color: #0d47a1;
+  font-size: 24px;
+}
+
+.tarjeta-habilidad p {
+  margin: 12px 0;
+  color: #444;
+  font-size: 18px;
+}
+
+.imagen-habilidad {
+  width: 90%;
+  height: 180px;
+
+  display: block;
+  margin: 0 auto 25px;
+
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+/* =========================
+   BOTÓN INICIO
+   SIEMPRE ABAJO Y CENTRADO
+========================= */
+
+.boton-centro {
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin-top: auto;
+  padding: 30px 0 40px;
+}
+
+.inicio {
+  width: 260px;
+  height: 65px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 50px;
+
+  background: linear-gradient(135deg, #1976d2, #42a5f5);
+
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+
+  box-shadow: 0 8px 20px rgba(25, 118, 210, 0.35);
+
+  transition: 0.3s;
+}
+
+.inicio:hover {
+  transform: translateY(-5px);
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1000px) {
+  .contenido {
+    flex-direction: column;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .izquierda {
+    width: 100%;
+  }
+
+  .izquierda h1 {
+    font-size: 65px;
+  }
+
+  .subtitulo {
+    font-size: 28px;
+  }
+
+  .botones {
+    justify-content: center;
+  }
+
+  .foto {
+    width: 350px;
+    height: 420px;
+  }
+
+  .contenido-logros {
+    grid-template-columns: 1fr;
+  }
+
+  .foto-logro {
+    width: 220px;
+    height: 220px;
+  }
+
+  .contenedor-habilidades {
+    flex-wrap: wrap;
+  }
+}
+
+/* =========================
+   CELULAR
+========================= */
+
+@media (max-width: 600px) {
+  .header {
+    padding: 15px;
+  }
+
+  .header h2 {
+    font-size: 24px;
+  }
+
+  /* INICIO */
+
+  .contenido {
+    width: 92%;
+    padding: 30px 0;
+  }
+
+  .izquierda h1 {
+    font-size: 48px;
+  }
+
+  .subtitulo {
+    margin: 20px 0 30px;
+    font-size: 22px;
+  }
+
+  .botones {
+    width: 100%;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .botones button,
+  .boton-link {
+    height: 70px;
+    font-size: 19px;
+  }
+
+  .foto {
+    width: 280px;
+    height: 350px;
+  }
+
+  .contacto {
+    width: 100%;
+    font-size: 18px;
+  }
+
+  /* LOGROS */
+
+  .contenido-logros {
+    width: 92%;
+    padding: 45px 0 30px;
+
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .contenido-logros h1 {
+    grid-column: 1;
+    font-size: 40px;
+    margin-bottom: 5px;
+  }
+
+  .tarjeta-logro {
+    min-height: 400px;
+    padding: 25px;
+
+    flex-direction: column;
+    justify-content: center;
+
+    text-align: center;
+  }
+
+  .foto-logro {
+    width: 200px;
+    height: 200px;
+  }
+
+  .info-logro h3 {
+    font-size: 22px;
+  }
+
+  .info-logro p {
+    font-size: 17px;
+  }
+
+  /* EXPERIENCIA */
+
+  .contenido-experiencia {
+    width: 92%;
+    padding: 45px 0 30px;
+    gap: 25px;
+  }
+
+  .contenido-experiencia h1 {
+    font-size: 40px;
+  }
+
+  .tarjeta-experiencia {
+    width: 100%;
+    min-height: 400px;
+    padding: 25px;
+  }
+
+  .logo-empresa {
+    width: 220px;
+    height: 190px;
+  }
+
+  .info-experiencia h3 {
+    font-size: 23px;
+  }
+
+  .info-experiencia p {
+    font-size: 17px;
+  }
+
+  /* HABILIDADES */
+
+  .contenido-habilidades {
+    padding: 45px 20px 30px;
+  }
+
+  .contenido-habilidades h1 {
+    font-size: 40px;
+    margin-bottom: 25px;
+  }
+
+  .contenedor-habilidades {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .tarjeta-habilidad {
+    width: 95%;
+    min-height: 400px;
+    padding: 30px;
+  }
+
+  .imagen-habilidad {
+    width: 90%;
+    height: 180px;
+  }
+
+  /* BOTÓN INICIO */
+
+  .boton-centro {
+    margin-top: auto;
+    padding: 25px 0 35px;
+  }
+
+  .inicio {
+    width: 220px;
+    height: 55px;
+    font-size: 18px;
+  }
+
+  /* FOOTER */
+
+  .footer {
+    padding: 15px 10px;
+  }
+
+  .footer h3 {
+    font-size: 17px;
+  }
+}
+
+/* =========================
+   CONTACTO
+========================= */
+
+.contenido-contacto {
+  flex: 1;
+  width: 90%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 60px 0 30px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contenido-contacto h1 {
+  margin-bottom: 35px;
+  color: #0d47a1;
+  font-size: 55px;
+  text-align: center;
+}
+
+.tarjeta-contacto {
+  width: 100%;
+  padding: 40px;
+
+  background: white;
+  border-radius: 25px;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.tarjeta-contacto h2 {
+  margin-bottom: 30px;
+
+  color: #0d47a1;
+  font-size: 30px;
+  text-align: center;
+}
+
+.formulario-contacto {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.campo label {
+  color: #333;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.campo input,
+.campo textarea {
+  width: 100%;
+  padding: 14px;
+
+  border: 2px solid #d5e2f5;
+  border-radius: 10px;
+
+  font-size: 17px;
+  outline: none;
+
+  transition: 0.3s;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+  border-color: #1976d2;
+  box-shadow: 0 0 5px rgba(25, 118, 210, 0.25);
+}
+
+.campo textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+
+.opciones {
+  display: flex;
+  gap: 35px;
+  margin-top: 5px;
+}
+
+.opciones label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  font-size: 18px;
+  font-weight: normal;
+  cursor: pointer;
+}
+
+.opciones input {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.boton-enviar {
+  width: 100%;
+  height: 60px;
+
+  margin-top: 5px;
+
+  border: none;
+  border-radius: 15px;
+
+  background: linear-gradient(135deg, #00bcd4, #009688);
+  color: white;
+
+  font-size: 20px;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.boton-enviar:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(135deg, #26c6da, #00897b);
+}
+
+/* =========================
+   CONTACTO - CELULAR
+========================= */
+
+@media (max-width: 600px) {
+  .contenido-contacto {
+    width: 92%;
+    padding: 40px 0 25px;
+  }
+
+  .contenido-contacto h1 {
+    font-size: 40px;
+    margin-bottom: 25px;
+  }
+
+  .tarjeta-contacto {
+    padding: 25px 20px;
+  }
+
+  .tarjeta-contacto h2 {
+    font-size: 23px;
+    margin-bottom: 25px;
+  }
+
+  .campo label {
+    font-size: 16px;
+  }
+
+  .campo input,
+  .campo textarea {
+    font-size: 16px;
+  }
+
+  .opciones {
+    gap: 25px;
+  }
+
+  .boton-enviar {
+    height: 55px;
+    font-size: 18px;
+  }
+}
+
